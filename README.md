@@ -37,9 +37,4 @@ This project blends **data science, visualization, and automation** to deliver p
 GDP-Analysis/
 │── gdp.csv                  # Dataset
 │── gdp_analysis.ipynb       # Main analysis notebook
-│── GDP Individual/          # Per-country GDP plots
-│── GDP Individual WRT World/# Per-country GDP vs. World plots
-│── GDP Growth Individual/   # Per-country GDP growth plots
-│── World GDP.html            # Interactive Plotly visualization
-│── India GDP.html            # Interactive India GDP visualization
 │── README.md                 # Project documentation
